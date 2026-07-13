@@ -212,7 +212,7 @@ CI/CD: Both Render services auto-deploy on every push to `main`. Streamlit Cloud
 
 ## Built By
 
-**Akhilesh Kovelakuntla** — 3rd Year CS Student  
+**Ashok Yekkanti** — 3rd Year CS Student  
 Building AI agent systems for real-world learning problems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Akhilesh%20Kovelakuntla-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/akhilesh-kovelakuntla-09a488265)
